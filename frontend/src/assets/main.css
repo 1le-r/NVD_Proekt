@@ -1,0 +1,60 @@
+:root {
+  --bg:       #080810;
+  --s1:       #0e0e1c;
+  --s2:       #141428;
+  --s3:       #1c1c38;
+  --s4:       #242448;
+  --s5:       #2e2e5e;
+  --b1: rgba(255,255,255,.05);
+  --b2: rgba(255,255,255,.09);
+  --b3: rgba(255,255,255,.15);
+  --b4: rgba(255,255,255,.24);
+  --text:   #ecedf8;
+  --text2:  #aaabcc;
+  --muted:  #5a5a90;
+  --purple: #8b78fa;
+  --purpd:  #6a58f0;
+  --green:  #34d399;
+  --blue:   #60a5fa;
+  --amber:  #fbbf24;
+  --red:    #f87171;
+  --pink:   #f472b6;
+  --teal:   #2dd4bf;
+  --r-xs: 6px;  --r-sm: 8px;
+  --r-md: 12px; --r-lg: 16px;
+  --r-xl: 22px; --r-2xl: 32px;
+  --font-display: 'Syne', system-ui, sans-serif;
+  --font-body:    'Inter', system-ui, sans-serif;
+  --shadow-card:  0 2px 16px rgba(0,0,0,.45), 0 1px 3px rgba(0,0,0,.3);
+  --shadow-hover: 0 12px 40px rgba(0,0,0,.6), 0 0 0 1px rgba(139,120,250,.3);
+  --shadow-glow:  0 0 28px rgba(139,120,250,.35);
+}
+
+*,*::before,*::after { box-sizing: border-box; margin:0; padding:0; }
+html { scroll-behavior:smooth; color-scheme:dark; }
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size: 15px;
+  line-height: 1.6;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+a { color:inherit; text-decoration:none; }
+button { font-family:inherit; cursor:pointer; }
+img { display:block; max-width:100%; }
+::-webkit-scrollbar { width:5px; height:5px; }
+::-webkit-scrollbar-track { background:transparent; }
+::-webkit-scrollbar-thumb { background:var(--s5); border-radius:3px; }
+
+/* ── Page transitions ── */
+.page-enter-active { transition: opacity .25s ease, transform .25s ease; }
+.page-leave-active { transition: opacity .2s ease, transform .2s ease; }
+.page-enter-from  { opacity:0; transform:translateY(10px); }
+.page-leave-to    { opacity:0; transform:translateY(-6px); }
+
+/* ── Shared utility classes ── */
+.truncate { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.clamp2 { display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+.clamp3 { display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden; }
